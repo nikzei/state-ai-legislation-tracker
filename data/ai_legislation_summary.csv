@@ -1,14 +1,16 @@
 State,Total_Bills,Enacted,Active_Pending,Primary_Categories,Years_Active,Framework_Status
-Hawaii,18,0,0,Bias/Discrimination; Education/Child Protection; Elections,2026,Some Activity
+Hawaii,17,0,0,Bias/Discrimination; Education/Child Protection; Elections,2026,Some Activity
+Montana,13,0,0,Criminal Justice; Employment; Government Use,2026,Some Activity
 New York,12,0,0,Chatbots; Chatbots; Safety/Liability; Criminal Justice,2025; 2026,Some Activity
-Missouri,8,0,0,Chatbots; Criminal Justice; Healthcare,2026,Some Activity
-Washington,8,0,0,Chatbots; Chatbots; Education/Child Protection; Government Use; Education/Child Protection; Criminal Justice,2025; 2026,Some Activity
-Montana,7,0,0,Safety/Liability,2026,Some Activity
+Missouri,8,0,0,Chatbots; Criminal Justice; Government Use; Education/Child Protection,2026,Some Activity
+Washington,6,0,0,Chatbots; Chatbots; Education/Child Protection; Government Use; Education/Child Protection; Criminal Justice,2026,Some Activity
 New Jersey,5,0,0,Education/Child Protection; Elections; Privacy; Chatbots,2026,Some Activity
 Ohio,4,0,0,Elections; Safety/Liability,2025; 2026,Some Activity
-California,3,0,0,Employment; Safety/Liability,2026,Some Activity
 Alabama,2,0,0,Chatbots,2026,Minimal
+Nevada,2,0,0,Healthcare,2026,Minimal
+California,1,0,0,Safety/Liability,2026,Minimal
 Louisiana,1,0,0,,2026,Minimal
 Massachusetts,1,0,0,Chatbots,2025,Minimal
-Pennsylvania,1,0,0,Safety/Liability,2025,Minimal
-Utah,1,0,0,,2026,Minimal
+North Carolina,1,0,0,Safety/Liability,2025,Minimal
+Pennsylvania,1,0,0,Healthcare; Government Use; Financial Services; Safety/Liability,2025,Minimal
+Utah,1,0,0,Government Use; Education/Child Protection,2026,Minimal
