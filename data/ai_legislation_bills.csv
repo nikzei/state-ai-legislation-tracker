@@ -1,73 +1,65 @@
 State,Bill_ID,Title,Status,Category,Year,Session,Updated,URL,Last_Checked
-Arizona,SB 1044,appropriation; artificial intelligence; border security,Introduced,Safety/Liability,2026,58th-1st-regular,2026-12-17T00:31:06.428289+00:00,,2026-12-17 15:42:24
-California,AB 79,Department of Technology: high-risk automated decision systems: inventory.,Introduced,Safety/Liability,2026,20272028,2026-12-15T08:02:37.961336+00:00,,2026-12-17 15:42:24
-California,AB 98,Financial institutions: artificial intelligence.,Introduced,Financial Services,2026,20272028,2026-12-17T08:02:58.230811+00:00,,2026-12-17 15:42:24
-Hawaii,HB 1782,RELATING TO ARTIFICIAL INTELLIGENCE FOR THE PROTECTION OF MINORS.,Introduced,Education/Child Protection,2026,2026,2026-12-05T06:24:04.100515+00:00,,2026-12-17 15:42:24
-Hawaii,HB 2137,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:05:23.455007+00:00,,2026-12-17 15:42:24
-Hawaii,HB 2502,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:36:09.099698+00:00,,2026-12-17 15:42:24
-Hawaii,HB 2591,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:12:43.321083+00:00,,2026-12-17 15:42:24
-Hawaii,HB 2597,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:49:57.782282+00:00,,2026-12-17 15:42:24
-Hawaii,HB 639,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:37:02.910731+00:00,,2026-12-17 15:42:24
-Hawaii,HCR 192,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:52:15.508599+00:00,,2026-12-17 15:42:24
-Hawaii,HR 182,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:43:41.565398+00:00,,2026-12-17 15:42:24
-Hawaii,SB 1156,RELATING TO DEEPFAKES.,Introduced,Elections,2026,2026,2026-12-05T06:29:46.190973+00:00,,2026-12-17 15:42:24
-Hawaii,SB 2788,RELATING TO ARTIFICIAL INTELLIGENCE FOR THE PROTECTION OF MINORS.,Introduced,Education/Child Protection,2026,2026,2026-12-05T06:39:26.813388+00:00,,2026-12-17 15:42:24
-Hawaii,SB 3001,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:03:06.932635+00:00,,2026-12-17 15:42:24
-Hawaii,SB 640,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:21:22.207599+00:00,,2026-12-17 15:42:24
-Hawaii,SCR 184,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:57:35.521709+00:00,,2026-12-17 15:42:24
-Hawaii,SR 165,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:48:41.234908+00:00,,2026-12-17 15:42:24
-Illinois,SB 2909,SCH CD-TEACHER EVALUATION-AI,Introduced,General AI,2026,104th,2026-12-17T10:14:39.806000+00:00,,2026-12-17 15:42:24
-Missouri,HB 119,"Establishes the ""Missouri Artificial Intelligence Surveillance Accountability and Civil Liberties Protection Act""",Introduced,Criminal Justice,2026,2027,2026-12-09T20:50:59.097959+00:00,,2026-12-17 15:42:24
-Missouri,HB 126,"Establishes the ""AI Nonsentience and Responsibility Act""",Introduced,General AI,2026,2027,2026-12-12T00:58:16.420285+00:00,,2026-12-17 15:42:24
-Missouri,HB 129,Establishes provisions relating to companion chatbots,Introduced,Chatbots,2026,2027,2026-12-12T00:56:39.173230+00:00,,2026-12-17 15:42:24
-Missouri,HB 539,Creates the Transparency in Frontier Artificial Intelligence Act,Introduced,Transparency,2026,2027,2026-12-14T20:56:22.516781+00:00,,2026-12-17 15:42:24
-Missouri,HB 569,Regulates the use of AI in public schools,Introduced,Government Use; Education/Child Protection,2026,2027,2026-12-15T00:59:05.463736+00:00,,2026-12-17 15:42:24
-Missouri,HB 577,"Establishes the ""AI Non-Sentience and Responsibility Act""",Introduced,General AI,2026,2027,2026-12-15T16:59:51.076466+00:00,,2026-12-17 15:42:24
-Missouri,SB 146,Creates provisions relating to chatbots,Introduced,Chatbots,2026,2027,2026-12-08T00:50:58.873369+00:00,,2026-12-17 15:42:24
-Montana,LC 4001,Revise AI or synthetic media generated porn laws,Introduced,General AI,2026,2027,2026-12-14T01:57:18.384446+00:00,,2026-12-17 15:42:24
-Montana,LC 4086,Mandate public employees disclose generative AI role in document creation,Introduced,Employment; Government Use,2026,2027,2026-12-14T01:57:11.123868+00:00,,2026-12-17 15:42:24
-Montana,LC 4097,Create restrictions around sexually explicit AI companion programs,Introduced,General AI,2026,2027,2026-12-14T01:55:06.478169+00:00,,2026-12-17 15:42:24
-Montana,LC 4098,Generally revise AI laws,Introduced,General AI,2026,2027,2026-12-14T01:50:17.763013+00:00,,2026-12-17 15:42:24
-Montana,LC 4147,Generally revise algorithmic pricing laws,Introduced,General AI,2026,2027,2026-12-14T07:41:49.426560+00:00,,2026-12-17 15:42:24
-New Jersey,A 4729,Requires disclosure to be made when generative artificial intelligence is used to operate chatbots that provide election related information.,Introduced,Elections; Transparency; Chatbots,2026,222,2026-12-16T07:12:24.676338+00:00,,2026-12-17 15:42:24
-New Jersey,A 5607,Establishes content and data privacy requirements for chatbot providers.,Introduced,Privacy; Chatbots,2026,222,2026-12-16T07:32:00.428533+00:00,,2026-12-17 15:42:24
-New Jersey,A 5913,Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology.,Introduced,Elections,2026,222,2026-12-09T02:58:52.282131+00:00,,2026-12-17 15:42:24
-New Jersey,S 329,Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology.,Introduced,Elections,2026,222,2026-12-04T10:13:51.525797+00:00,,2026-12-17 15:42:24
-New Jersey,S 5098,Establishes content and data privacy requirements for chatbot providers.,Introduced,Privacy; Chatbots,2026,222,2026-12-15T08:28:59.768224+00:00,,2026-12-17 15:42:24
-Ohio,HB 1000,Regulate deceptive synthetic media with intent to affect election,Introduced,Elections,2026,136,2026-12-08T01:53:55.504644+00:00,,2026-12-17 15:42:24
-South Carolina,H 3569,Protecting Children from Chatbots,Introduced,Chatbots; Education/Child Protection,2026,2027-2028,2026-12-16T09:00:32.870918+00:00,,2026-12-17 15:42:24
-South Carolina,H 3571,Chatbot Regulation,Introduced,Chatbots,2026,2027-2028,2026-12-16T09:03:20.104828+00:00,,2026-12-17 15:42:24
-South Carolina,H 3593,AI in education,Introduced,Education/Child Protection,2026,2027-2028,2026-12-16T09:03:25.442566+00:00,,2026-12-17 15:42:24
-South Carolina,H 3608,AI Accountability Program,Introduced,General AI,2026,2027-2028,2026-12-16T09:00:43.096329+00:00,,2026-12-17 15:42:24
-South Carolina,S 107,Health Claims & AI,Introduced,Healthcare,2026,2027-2028,2026-12-16T08:59:08.062256+00:00,,2026-12-17 15:42:24
-South Carolina,S 169,Artificial Intelligence and Therapy or Psychotherapy,Introduced,General AI,2026,2027-2028,2026-12-16T08:58:48.088581+00:00,,2026-12-17 15:42:24
-South Carolina,S 196,"Artificial intelligence, consumer protection",Introduced,General AI,2026,2027-2028,2026-12-16T08:57:52.559763+00:00,,2026-12-17 15:42:24
-South Carolina,S 203,Chatbot Regulation,Introduced,Chatbots,2026,2027-2028,2026-12-16T08:59:51.586811+00:00,,2026-12-17 15:42:24
-South Carolina,S 66,Conversational Artificial Intelligence Safety,Introduced,Safety/Liability,2026,2027-2028,2026-12-16T09:00:27.684663+00:00,,2026-12-17 15:42:24
-Tennessee,HB 21,"Consumer Protection - As introduced, prohibits an entity from setting the price of a specific good or service using personalized algorithmic pricing; designates a violation as an unfair or deceptive act or practice affecting trade or commerce in violation of the Tennessee Consumer Protection Act of 1977; exempts certain entities from the prohibition. - Amends TCA Title 47, Chapter 18, Part 1.",Introduced,General AI,2026,115,2026-12-16T00:26:17.985987+00:00,,2026-12-17 15:42:24
-Utah,HB 132,Artificial Intelligence in Criminal Sentencing Amendments,Introduced,Criminal Justice,2026,2027,2026-12-15T21:07:22.979123+00:00,,2026-12-17 15:42:24
-Utah,SCR 3,Concurrent Resolution Regarding Artificial Intelligence Policies in Public Education,Introduced,Government Use; Education/Child Protection,2026,2027,2026-12-15T21:08:20.175058+00:00,,2026-12-17 15:42:24
-Washington,HB 1091,Concerning bargaining over matters related to artificial intelligence.,Introduced,General AI,2026,2027-2028,2026-12-16T21:07:25.996897+00:00,,2026-12-17 15:42:24
-Washington,HB 1092,Addressing the legal status of artificial intelligence.,Introduced,General AI,2026,2027-2028,2026-12-16T21:07:16.010160+00:00,,2026-12-17 15:42:24
-Washington,HB 2225,Concerning regulation of artificial intelligence companion chatbots.,Introduced,Chatbots,2026,2025-2026,2026-10-28T10:35:09.793410+00:00,,2026-12-17 15:42:24
-Washington,HB 2667,Providing consumer protections for artificial intelligence systems.,Introduced,General AI,2026,2025-2026,2026-11-26T10:20:50.513127+00:00,,2026-12-17 15:42:24
-Washington,SB 5004,Concerning artificial intelligence companion chatbot protections for minors.,Introduced,Chatbots; Education/Child Protection,2026,2027-2028,2026-12-09T15:27:22.433027+00:00,,2026-12-17 15:42:24
-Washington,SB 5044,"Addressing artificial intelligence, student discipline, and surveillance in public schools.",Introduced,Government Use; Education/Child Protection; Criminal Justice,2026,2027-2028,2026-12-09T15:27:33.973485+00:00,,2026-12-17 15:42:24
-Washington,SB 5103,Integrating artificial intelligence literacy in public schools.,Introduced,Government Use; Education/Child Protection,2026,2027-2028,2026-12-16T01:06:25.248772+00:00,,2026-12-17 15:42:24
-Washington,SB 5984,Concerning regulation of artificial intelligence companion chatbots.,Introduced,Chatbots,2026,2025-2026,2026-10-28T10:37:52.542028+00:00,,2026-12-17 15:42:24
-Massachusetts,S 243,An Act requiring consumer notification for chatbot systems,Introduced,Chatbots,2025,194th,2026-07-09T07:23:08.853331+00:00,,2026-12-17 15:42:24
-Michigan,SB 760,Trade: business regulation; availability of companion chatbots to minors; prohibit. Creates new act.,Introduced,Chatbots; Education/Child Protection,2025,2025-2026,2026-12-15T21:51:40.430545+00:00,,2026-12-17 15:42:24
-New York,A 1342,Requires the collection of oaths of responsible use from users of certain generative or surveillance advanced artificial intelligence systems,Introduced,Criminal Justice,2025,2025-2026,2026-11-26T13:38:39.747241+00:00,,2026-12-17 15:42:24
-New York,A 222,"Relates to liability for misleading, incorrect, contradictory or harmful information provided to a user by a chatbot",Introduced,Chatbots; Safety/Liability,2025,2025-2026,2026-11-26T13:50:00.581136+00:00,,2026-12-17 15:42:24
-New York,A 6491,Prohibits the creation and dissemination of synthetic media within sixty days of an election with intent to unduly influence the outcome of an election,Introduced,Elections,2025,2025-2026,2026-11-26T13:35:37.850758+00:00,,2026-12-17 15:42:24
-New York,A 768,"Enacts the ""New York artificial intelligence consumer protection act""",Introduced,General AI,2025,2025-2026,2026-11-26T13:25:56.538574+00:00,,2026-12-17 15:42:24
-New York,A 8884,Relates to the development and use of certain artificial intelligence systems,Introduced,General AI,2025,2025-2026,2026-11-26T14:01:27.636771+00:00,,2026-12-17 15:42:24
-New York,S 1169,Relates to the development and use of certain artificial intelligence systems,Introduced,General AI,2025,2025-2026,2026-11-26T13:05:20.816178+00:00,,2026-12-17 15:42:24
-New York,S 1962,"Enacts the ""New York artificial intelligence consumer protection act""",Introduced,General AI,2025,2025-2026,2026-11-26T13:37:08.920437+00:00,,2026-12-17 15:42:24
-New York,S 5668,"Relates to liability for misleading, incorrect, contradictory or harmful information provided to a user by a chatbot",Introduced,Chatbots; Safety/Liability,2025,2025-2026,2026-11-26T14:09:22.802658+00:00,,2026-12-17 15:42:24
-New York,S 7599,Relates to automated decision-making by government agencies,Introduced,Government Use,2025,2025-2026,2026-11-26T13:40:23.194340+00:00,,2026-12-17 15:42:24
-North Carolina,HB 301,Social Media and Artificial Intelligence (AI) Safety.,Introduced,Safety/Liability,2025,2025,2026-12-15T17:13:45.725009+00:00,,2026-12-17 15:42:24
-Ohio,HB 362,Regulate fraudulent synthetic media for influencing elections,Introduced,Elections,2025,136,2026-12-07T22:21:00.787515+00:00,,2026-12-17 15:42:24
-Ohio,HB 524,Impose penalties for AI models suggesting harming self or another,Introduced,Safety/Liability,2025,136,2026-12-15T00:50:14.421709+00:00,,2026-12-17 15:42:24
-Ohio,SB 163,"Regards AI images, simulated child porn, replica identity fraud",Introduced,Education/Child Protection,2025,136,2026-12-16T05:39:26.583206+00:00,,2026-12-17 15:42:24
-Pennsylvania,HB 1925,"An Act amending Titles 35 (Health and Safety), 40 (Insurance) and 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",Introduced,Healthcare; Government Use; Financial Services; Safety/Liability,2025,2025-2026,2026-12-13T15:56:55.461710+00:00,,2026-12-17 15:42:24
+Arizona,HB 2024,artificial intelligence; digital watermarks,Introduced,Transparency,2026,58th-1st-regular,2026-12-19T00:31:23.290152+00:00,,2026-12-21 18:47:13
+Hawaii,HB 1782,RELATING TO ARTIFICIAL INTELLIGENCE FOR THE PROTECTION OF MINORS.,Introduced,Education/Child Protection,2026,2026,2026-12-05T06:24:04.100515+00:00,,2026-12-21 18:47:13
+Hawaii,HB 2137,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-19T06:16:05.311024+00:00,,2026-12-21 18:47:13
+Hawaii,HB 2502,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:36:09.099698+00:00,,2026-12-21 18:47:13
+Hawaii,HB 2591,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-19T06:04:10.088201+00:00,,2026-12-21 18:47:13
+Hawaii,HB 2597,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-19T06:08:56.369667+00:00,,2026-12-21 18:47:13
+Hawaii,HB 546,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-19T06:02:43.790910+00:00,,2026-12-21 18:47:13
+Hawaii,HB 639,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:37:02.910731+00:00,,2026-12-21 18:47:13
+Hawaii,HCR 192,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:52:15.508599+00:00,,2026-12-21 18:47:13
+Hawaii,HR 182,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:43:41.565398+00:00,,2026-12-21 18:47:13
+Hawaii,SB 1156,RELATING TO DEEPFAKES.,Introduced,Elections,2026,2026,2026-12-05T06:29:46.190973+00:00,,2026-12-21 18:47:13
+Hawaii,SB 2788,RELATING TO ARTIFICIAL INTELLIGENCE FOR THE PROTECTION OF MINORS.,Introduced,Education/Child Protection,2026,2026,2026-12-05T06:39:26.813388+00:00,,2026-12-21 18:47:13
+Hawaii,SB 3001,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:03:06.932635+00:00,,2026-12-21 18:47:13
+Hawaii,SB 640,RELATING TO ARTIFICIAL INTELLIGENCE.,Introduced,General AI,2026,2026,2026-12-05T06:21:22.207599+00:00,,2026-12-21 18:47:13
+Hawaii,SCR 184,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:57:35.521709+00:00,,2026-12-21 18:47:13
+Hawaii,SR 165,REQUESTING THE HAWAIʻI CIVIL RIGHTS COMMISSION TO EXAMINE THE APPLICABILITY OF EXISTING STATE ANTI-DISCRIMINATION LAWS TO ALGORITHMIC AND AUTOMATED DECISION SYSTEMS.,Introduced,Bias/Discrimination,2026,2026,2026-12-05T06:48:41.234908+00:00,,2026-12-21 18:47:13
+Illinois,SB 2909,SCH CD-TEACHER EVALUATION-AI,Introduced,General AI,2026,104th,2026-12-17T10:14:39.806000+00:00,,2026-12-21 18:47:13
+Indiana,HB 1057,Ban on employer use of automated decision systems.,Introduced,Employment,2026,2027,2026-12-18T00:24:44.900924+00:00,,2026-12-21 18:47:13
+Missouri,HB 129,Establishes provisions relating to companion chatbots,Introduced,Chatbots,2026,2027,2026-12-12T00:56:39.173230+00:00,,2026-12-21 18:47:13
+Missouri,HB 246,Creates provisions relating to artificial intelligence in mental health,Introduced,Healthcare,2026,2027,2026-12-21T17:16:50.358224+00:00,,2026-12-21 18:47:13
+Missouri,HB 569,Regulates the use of AI in public schools,Introduced,Government Use; Education/Child Protection,2026,2027,2026-12-15T00:59:05.463736+00:00,,2026-12-21 18:47:13
+Missouri,SB 146,Creates provisions relating to chatbots,Introduced,Chatbots,2026,2027,2026-12-08T00:50:58.873369+00:00,,2026-12-21 18:47:13
+Missouri,SB 405,Creates provisions relating to artificial intelligence in health care,Introduced,Healthcare,2026,2027,2026-12-21T17:18:11.049686+00:00,,2026-12-21 18:47:13
+Montana,LC 4001,Revise AI or synthetic media generated porn laws,Introduced,General AI,2026,2027,2026-12-14T01:57:18.384446+00:00,,2026-12-21 18:47:13
+Montana,LC 4643,Montana AI financial protection and accountability act,Introduced,Financial Services,2026,2027,2026-12-19T14:15:30.823384+00:00,,2026-12-21 18:47:13
+Montana,SB 24,Revise infrastructure controlled by critical artificial intelligence system laws,Introduced,General AI,2026,2027,2026-12-19T02:11:44.025174+00:00,,2026-12-21 18:47:13
+New Jersey,A 3058,Establishes Deepfake Technology Unit in DLPS. *,Introduced,Elections,2026,222,2026-12-18T20:58:37.359248+00:00,,2026-12-21 18:47:13
+New Jersey,A 4729,Requires disclosure to be made when generative artificial intelligence is used to operate chatbots that provide election related information.,Introduced,Elections; Transparency; Chatbots,2026,222,2026-12-18T20:44:07.283114+00:00,,2026-12-21 18:47:13
+New Jersey,A 5607,Establishes content and data privacy requirements for chatbot providers.,Introduced,Privacy; Chatbots,2026,222,2026-12-18T03:31:02.018229+00:00,,2026-12-21 18:47:13
+New Jersey,A 5913,Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology.,Introduced,Elections,2026,222,2026-12-09T02:58:52.282131+00:00,,2026-12-21 18:47:13
+New Jersey,S 329,Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology.,Introduced,Elections,2026,222,2026-12-04T10:13:51.525797+00:00,,2026-12-21 18:47:13
+New Jersey,S 5098,Establishes content and data privacy requirements for chatbot providers.,Introduced,Privacy; Chatbots,2026,222,2026-12-18T21:03:12.826787+00:00,,2026-12-21 18:47:13
+Ohio,HB 1000,Regulate deceptive synthetic media with intent to affect election,Introduced,Elections,2026,136,2026-12-08T01:53:55.504644+00:00,,2026-12-21 18:47:13
+Pennsylvania,HB 2314,An Act providing for a public education campaign focused on educating the public about artificial intelligence and improving AI consumer literacy.,Introduced,Elections; Government Use; Education/Child Protection,2026,2025-2026,2026-12-18T16:41:27.773201+00:00,,2026-12-21 18:47:13
+South Carolina,H 3569,Protecting Children from Chatbots,Introduced,Chatbots; Education/Child Protection,2026,2027-2028,2026-12-18T01:04:51.184320+00:00,,2026-12-21 18:47:13
+South Carolina,H 3571,Chatbot Regulation,Introduced,Chatbots,2026,2027-2028,2026-12-18T01:04:04.926057+00:00,,2026-12-21 18:47:13
+South Carolina,H 3593,AI in education,Introduced,Education/Child Protection,2026,2027-2028,2026-12-18T01:07:18.306152+00:00,,2026-12-21 18:47:13
+South Carolina,H 3608,AI Accountability Program,Introduced,General AI,2026,2027-2028,2026-12-16T09:00:43.096329+00:00,,2026-12-21 18:47:13
+South Carolina,H 3743,AI Use in Public Schools,Introduced,Government Use; Education/Child Protection,2026,2027-2028,2026-12-18T01:02:31.871126+00:00,,2026-12-21 18:47:13
+South Carolina,S 107,Health Claims & AI,Introduced,Healthcare,2026,2027-2028,2026-12-18T01:00:57.209598+00:00,,2026-12-21 18:47:13
+South Carolina,S 203,Chatbot Regulation,Introduced,Chatbots,2026,2027-2028,2026-12-18T01:03:13.441475+00:00,,2026-12-21 18:47:13
+Texas,SB 594,Relating to the legal status of artificial intelligence systems and to civil liability for harm caused by artificial intelligence systems.,Introduced,Safety/Liability,2026,90R,2026-12-19T02:51:23.422926+00:00,,2026-12-21 18:47:13
+Utah,HB 132,Artificial Intelligence in Criminal Sentencing Amendments,Introduced,Criminal Justice,2026,2027,2026-12-18T21:08:36.816607+00:00,,2026-12-21 18:47:13
+Utah,SCR 3,Concurrent Resolution Regarding Artificial Intelligence Policies in Public Education,Introduced,Government Use; Education/Child Protection,2026,2027,2026-12-18T21:09:04.950607+00:00,,2026-12-21 18:47:13
+Washington,HB 1106,Concerning automated decision systems.,Introduced,General AI,2026,2027-2028,2026-12-17T21:08:59.918103+00:00,,2026-12-21 18:47:13
+Washington,HB 2225,Concerning regulation of artificial intelligence companion chatbots.,Introduced,Chatbots,2026,2025-2026,2026-10-28T10:35:09.793410+00:00,,2026-12-21 18:47:13
+Washington,HB 2667,Providing consumer protections for artificial intelligence systems.,Introduced,General AI,2026,2025-2026,2026-11-26T10:20:50.513127+00:00,,2026-12-21 18:47:13
+Washington,SB 5004,Concerning artificial intelligence companion chatbot protections for minors.,Introduced,Chatbots; Education/Child Protection,2026,2027-2028,2026-12-09T15:27:22.433027+00:00,,2026-12-21 18:47:13
+Washington,SB 5103,Integrating artificial intelligence literacy in public schools.,Introduced,Government Use; Education/Child Protection,2026,2027-2028,2026-12-16T01:06:25.248772+00:00,,2026-12-21 18:47:13
+Washington,SB 5984,Concerning regulation of artificial intelligence companion chatbots.,Introduced,Chatbots,2026,2025-2026,2026-10-28T10:37:52.542028+00:00,,2026-12-21 18:47:13
+Massachusetts,S 243,An Act requiring consumer notification for chatbot systems,Introduced,Chatbots,2025,194th,2026-07-09T07:23:08.853331+00:00,,2026-12-21 18:47:13
+Michigan,SB 760,Trade: business regulation; availability of companion chatbots to minors; prohibit. Creates new act.,Introduced,Chatbots; Education/Child Protection,2025,2025-2026,2026-12-15T21:51:40.430545+00:00,,2026-12-21 18:47:13
+New York,A 1342,Requires the collection of oaths of responsible use from users of certain generative or surveillance advanced artificial intelligence systems,Introduced,Criminal Justice,2025,2025-2026,2026-11-26T13:38:39.747241+00:00,,2026-12-21 18:47:13
+New York,A 222,"Relates to liability for misleading, incorrect, contradictory or harmful information provided to a user by a chatbot",Introduced,Chatbots; Safety/Liability,2025,2025-2026,2026-11-26T13:50:00.581136+00:00,,2026-12-21 18:47:13
+New York,A 6491,Prohibits the creation and dissemination of synthetic media within sixty days of an election with intent to unduly influence the outcome of an election,Introduced,Elections,2025,2025-2026,2026-11-26T13:35:37.850758+00:00,,2026-12-21 18:47:13
+New York,A 768,"Enacts the ""New York artificial intelligence consumer protection act""",Introduced,General AI,2025,2025-2026,2026-11-26T13:25:56.538574+00:00,,2026-12-21 18:47:13
+New York,A 8884,Relates to the development and use of certain artificial intelligence systems,Introduced,General AI,2025,2025-2026,2026-11-26T14:01:27.636771+00:00,,2026-12-21 18:47:13
+New York,S 1169,Relates to the development and use of certain artificial intelligence systems,Introduced,General AI,2025,2025-2026,2026-11-26T13:05:20.816178+00:00,,2026-12-21 18:47:13
+New York,S 1962,"Enacts the ""New York artificial intelligence consumer protection act""",Introduced,General AI,2025,2025-2026,2026-11-26T13:37:08.920437+00:00,,2026-12-21 18:47:13
+New York,S 5668,"Relates to liability for misleading, incorrect, contradictory or harmful information provided to a user by a chatbot",Introduced,Chatbots; Safety/Liability,2025,2025-2026,2026-11-26T14:09:22.802658+00:00,,2026-12-21 18:47:13
+New York,S 7599,Relates to automated decision-making by government agencies,Introduced,Government Use,2025,2025-2026,2026-11-26T13:40:23.194340+00:00,,2026-12-21 18:47:13
+Ohio,HB 362,Regulate fraudulent synthetic media for influencing elections,Introduced,Elections,2025,136,2026-12-07T22:21:00.787515+00:00,,2026-12-21 18:47:13
+Ohio,SB 163,"Regards AI images, simulated child porn, replica identity fraud",Introduced,Education/Child Protection,2025,136,2026-12-16T05:39:26.583206+00:00,,2026-12-21 18:47:13
+Pennsylvania,HB 1925,"An Act amending Titles 35 (Health and Safety), 40 (Insurance) and 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",Introduced,Healthcare; Government Use; Financial Services; Safety/Liability,2025,2025-2026,2026-12-21T03:20:45.638519+00:00,,2026-12-21 18:47:13
