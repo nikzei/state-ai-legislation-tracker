@@ -1,17 +1,15 @@
 State,Total_Bills,Enacted,Active_Pending,Primary_Categories,Years_Active,Framework_Status
 Hawaii,15,0,0,Bias/Discrimination; Education/Child Protection; Elections,2026,Some Activity
-New York,9,0,0,Chatbots; Safety/Liability; Criminal Justice; Elections,2025,Some Activity
-South Carolina,7,0,0,Chatbots; Chatbots; Education/Child Protection; Education/Child Protection,2026,Some Activity
+New York,8,0,0,Chatbots; Safety/Liability; Elections; Government Use,2025,Some Activity
+Alabama,7,0,0,Chatbots; Healthcare; Transparency,2026,Some Activity
+Washington,7,0,0,Chatbots; Chatbots; Education/Child Protection; Government Use; Education/Child Protection,2026,Some Activity
 New Jersey,6,0,0,Elections; Elections; Transparency; Chatbots; Privacy; Chatbots,2026,Some Activity
-Washington,6,0,0,Chatbots; Chatbots; Education/Child Protection; Government Use; Education/Child Protection,2026,Some Activity
-Missouri,5,0,0,Chatbots; Government Use; Education/Child Protection; Healthcare,2026,Some Activity
-Montana,3,0,0,Financial Services,2026,Some Activity
-Ohio,3,0,0,Education/Child Protection; Elections,2025; 2026,Some Activity
-Pennsylvania,2,0,0,Elections; Government Use; Education/Child Protection; Healthcare; Government Use; Financial Services; Safety/Liability,2025; 2026,Minimal
-Utah,2,0,0,Criminal Justice; Government Use; Education/Child Protection,2026,Minimal
-Arizona,1,0,0,Transparency,2026,Minimal
-Illinois,1,0,0,,2026,Minimal
-Indiana,1,0,0,Employment,2026,Minimal
-Massachusetts,1,0,0,Chatbots,2025,Minimal
+Missouri,4,0,0,Chatbots; Government Use; Education/Child Protection,2026,Some Activity
+South Carolina,4,0,0,Chatbots; Chatbots; Education/Child Protection,2026,Some Activity
+Montana,2,0,0,,2026,Minimal
+Ohio,2,0,0,Elections,2025; 2026,Minimal
 Michigan,1,0,0,Chatbots; Education/Child Protection,2025,Minimal
-Texas,1,0,0,Safety/Liability,2026,Minimal
+Oklahoma,1,0,0,Education/Child Protection,2026,Minimal
+Pennsylvania,1,0,0,Healthcare; Government Use; Financial Services; Safety/Liability,2025,Minimal
+Utah,1,0,0,Criminal Justice,2026,Minimal
+Virginia,1,0,0,,2026,Minimal
